@@ -12,7 +12,7 @@ from core.common import rconsvc, portmapper, svrhelpers
 from servers.factorio import messaging as msg
 
 _MAP, _ZIP, _AUTOBACKUP_PREFIX = 'map', '.zip', '_autosave'
-_BASE_MOD_NAMES = 'base', 'elevated-rails', 'quality', 'space-age'
+_BASE_MOD_NAMES = 'base', 'elevated-rails', 'recycler', 'quality', 'space-age'
 
 
 def _default_cmdargs_settings() -> dict:
